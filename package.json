@@ -1,0 +1,25 @@
+{
+  "name": "@local/tool-bridge",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Cross-session injection and compute-resource leases for DSH: wake a peer conversation with a real message, read its reply, and coordinate heavy jobs with TTL locks.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.mjs",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

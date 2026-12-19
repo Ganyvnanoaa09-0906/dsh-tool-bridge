@@ -1,0 +1,7 @@
+node_modules/
+.test-state/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

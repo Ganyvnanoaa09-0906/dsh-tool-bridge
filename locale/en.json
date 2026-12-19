@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Bridge",
+    "description": "Cross-session injection and compute-resource leases: list conversations, wake a peer with a real message, read its reply, and keep heavy jobs from colliding with TTL locks."
+  }
+}
