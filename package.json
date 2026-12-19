@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Cross-session injection and compute-resource leases for DSH: wake a peer conversation with a real message, read its reply, and coordinate heavy jobs with TTL locks.",
-  "license": "MIT",
+  "license": "0BSD",
   "exports": {
     ".": "./index.mjs",
     "./locale/*.json": "./locale/*.json",

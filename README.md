@@ -1,7 +1,7 @@
 # tool-bridge — 跨会话消息桥 + 计算资源租约（DeepSeek Harness 插件）
 
 [![DSH plugin](https://img.shields.io/badge/DSH-plugin-1f6feb)](#install)
-[![license MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![license 0BSD](https://img.shields.io/badge/license-0BSD-green)](LICENSE)
 [![tests](https://img.shields.io/badge/tests-15%2F15-brightgreen)](#tests)
 
 English: **tool-bridge** is a DeepSeek Harness (DSH) host plugin that gives conversations on the same profile a *write* channel: one session can inject a real message into another session and wake it up, read its reply back (or wait for one synchronously), and take TTL-based advisory leases on shared resources (`cpu-heavy`, `gpu`, `port:7860`, …) so heavy jobs from different agents do not trample each other.
@@ -107,4 +107,4 @@ node test-bridge.mjs
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+0BSD (Zero-Clause BSD) — see [LICENSE](LICENSE).
